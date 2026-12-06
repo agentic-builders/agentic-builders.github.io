@@ -28,7 +28,7 @@
 - [Theona](https://theona.ai): Agents for team workflows.
 - [HookRadar](https://hookradar.net): Agentic creative director.
 - [VisibilityPro](https://visibilitypro.ai): Visibility in AI search.
-- [Aprena Academy](https://aprena.academy/): Career planning for experienced professionals.
+- [Aprena](https://aprena.pro/): Career planning for experienced professionals.
 - [Fina](https://fina.team/): Automation for finance teams.
 
 ## Optional
