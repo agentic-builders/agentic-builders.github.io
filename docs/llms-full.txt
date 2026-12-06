@@ -229,7 +229,7 @@ Portfolio: https://agenticbuilders.ai/portfolio/
 - Theona — https://theona.ai — Agents for team workflows. Maps how teams work across conversations, meetings and task trackers, then builds agents into existing tools such as Slack, Teams and CRM systems. Agents start in draft mode for human review.
 - HookRadar — https://hookradar.net — Agentic creative director. Finds creative patterns in live ads, organic content and competitor activity. Turns those signals into prioritized ideas and briefs that marketing teams can use to plan their next tests.
 - VisibilityPro — https://visibilitypro.ai — Visibility in AI search. Combines technical website improvements, content production and external mentions to help brands appear in AI answers. Uses AI agents with human review and measures mentions, citations and referral traffic.
-- Aprena Academy — https://aprena.academy/ — Career planning for experienced professionals. Helps experienced professionals explore realistic career paths using their existing skills, job market data and human support. Identifies skill gaps and offers practical learning and regular progress updates.
+- Aprena — https://aprena.pro/ — Career planning for experienced professionals. Helps experienced professionals explore realistic career paths using their existing skills, job market data and human support. Identifies skill gaps and offers practical learning and regular progress updates.
 - Fina — https://fina.team/ — Automation for finance teams. Processes invoices and bank statements, matches transactions with documents and prepares financial reports. Delivers files for finance teams to review and upload to their accounting systems.
 
 ## Common tasks

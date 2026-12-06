@@ -15,7 +15,7 @@
     "apply_url": "https://accidental-podium-c67.notion.site/a5032a0b4b1982f89291014f2df73ba9",
     "apply_url_note": "",
     "meet_url": "",
-    "newsletter_url": "",
+    "newsletter_url": "https://mailchi.mp/agenticbuilders/subscribe-to-the-agentic-builders-portfolio-digest",
     "legal_note": "The fund and site operator: Agentic Builders Capital LLC, a Delaware limited liability company.",
     "investing_entity": "Agentic Builders Capital LLC",
     "legal_form": "a Delaware limited liability company"
@@ -244,8 +244,8 @@
         "description": "Combines technical website improvements, content production and external mentions to help brands appear in AI answers. Uses AI agents with human review and measures mentions, citations and referral traffic."
       },
       {
-        "name": "Aprena Academy",
-        "url": "https://aprena.academy/",
+        "name": "Aprena",
+        "url": "https://aprena.pro/",
         "logo": "/portfolio-logos/aprena-academy-icon.png",
         "for_humans": "Career planning for experienced professionals.",
         "for_agents": "Career planning for experienced professionals.",

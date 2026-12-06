@@ -1,6 +1,6 @@
 <footer class="foot">
   <div class="foot-in">
-    <nav class="footer-links" aria-label="Footer">{% for item in site.navigation %}<a href="{{ item.url }}">{{ item.label }}</a> · {% endfor %}{% for item in site.footer_links %}<a href="{{ item.url }}">{{ item.label }}</a> · {% endfor %}<a class="footer-linkedin" href="{{ fund.fund.linkedin }}" target="_blank" rel="noopener">{% include "linkedin-icon.njk" %}<span>LinkedIn</span></a> · <a href="mailto:{{ fund.fund.email }}">{{ fund.fund.email }}</a></nav>
+    <nav class="footer-links" aria-label="Footer">{% for item in site.navigation %}<a href="{{ item.url }}">{{ item.label }}</a> · {% endfor %}{% for item in site.footer_links %}<a href="{% if item.label == "Newsletter" and fund.fund.newsletter_url %}{{ fund.fund.newsletter_url }}{% else %}{{ item.url }}{% endif %}">{{ item.label }}</a> · {% endfor %}<a class="footer-linkedin" href="{{ fund.fund.linkedin }}" target="_blank" rel="noopener">{% include "linkedin-icon.njk" %}<span>LinkedIn</span></a> · <a href="mailto:{{ fund.fund.email }}">{{ fund.fund.email }}</a></nav>
     <p class="disclaimer">{{ fund.fund.legal_name }}, {{ fund.fund.legal_form }} &middot; Last updated <time datetime="{{ fund.updated }}">{{ fund.updated | dateLabel }}</time>. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security. This site provides general information about the fund, its investment track and portfolio, and does not constitute investment advice.</p>
   </div>
 </footer>
